@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>シナジーマップとは | シナジーマップ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ecdfbd;
+    --panel:#f4ead0;
+    --panel-2:#ecdfc0;
+    --border:#c3ac7c;
+    --border-soft:#d6c194;
+    --text:#3b2a1a;
+    --text-dim:#6b5636;
+    --text-faint:#8a7550;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(139,111,63,0.12), transparent 55%),
+      radial-gradient(ellipse at 80% 85%, rgba(139,111,63,0.12), transparent 55%),
+      linear-gradient(135deg, #f1e6c8, #e4d3a3);
+    color:var(--text);
+    font-family:'Inter', system-ui, sans-serif;
+    min-height:100vh;
+  }
+  .wrap{
+    max-width:640px;
+    margin:0 auto;
+    padding:56px 24px 100px;
+  }
+  .back-link{
+    display:inline-flex; align-items:center; gap:6px;
+    font-family:'Inter', sans-serif; font-size:13px; font-weight:500;
+    color:var(--text-dim); text-decoration:none;
+    margin-bottom:28px;
+  }
+  .back-link:hover{color:var(--text);}
+  .brand-mark{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.14em;
+    color:var(--text-faint); text-transform:uppercase; margin:0 0 8px;
+  }
+  h1{
+    font-family:'IBM Plex Mono', monospace; font-weight:600; font-size:28px;
+    margin:0 0 24px; letter-spacing:-0.01em;
+  }
+  h2{
+    font-family:'IBM Plex Mono', monospace; font-size:14px; font-weight:600;
+    margin:32px 0 10px; color:var(--text);
+  }
+  p{
+    font-size:15px; line-height:1.9; color:var(--text-dim); margin:0 0 14px;
+  }
+  strong{ color:var(--text); }
+  .card{
+    background:var(--panel); border:1px solid var(--border); border-radius:10px;
+    padding:32px 36px; box-shadow:0 10px 32px rgba(0,0,0,0.12);
+  }
+  .credit{
+    font-size:12px; color:var(--text-faint); margin-top:28px; padding-top:16px;
+    border-top:1px solid var(--border-soft);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="index.html">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    マップに戻る
+  </a>
+
+  <div class="card">
+    <p class="brand-mark">about</p>
+    <h1>シナジーマップとは</h1>
+
+    <p>複数のプロジェクトや活動を同時に進めていると、それぞれが個別に競合と戦うだけの、エネルギーが分散した状態になりがちです。シナジーマップは、実業家の西野亮廣氏が自身の30〜40のプロジェクトを整理するために考案した、プロジェクト同士の関係性を一枚の地図として描き出す手法です。</p>
+
+    <h2>目的</h2>
+    <p>それぞれのプロジェクトが「何のために存在していて」「他のどのプロジェクトにどう効いているか」を矢印で結んでいくことで、活動全体のエネルギーが無駄なく循環する構造を作ることを目指します。</p>
+
+    <h2>3種類の矢印</h2>
+    <p>
+      <strong>広告</strong> — あるプロジェクトが別のプロジェクトの宣伝になっている関係<br>
+      <strong>世界観</strong> — ブランドや理念の土台を提供している関係<br>
+      <strong>お金</strong> — 収益や資金が流れている関係
+    </p>
+    <p>この地図では、こうした矢印に「向き(一方通行・相互)」と「タイプ(お金・広告・世界観)」を持たせて表現しています。</p>
+
+    <h2>孤立したプロジェクトを見つける</h2>
+    <p>矢印がどこにも繋がっていないプロジェクトは、全体の循環に貢献できていない可能性が高いプロジェクトです。頑張って続けているけれど実は誰の役にも立っていない活動を、地図に描き出すことで客観的に見つけられるというのが、このマップ最大の効能です。このアプリでも、繋がりのないノードは自動的に警告表示になります。</p>
+
+    <h2>このアプリでの見方</h2>
+    <p>円がプロジェクト、線が関係性です。線の色がタイプ、矢印の数(片方 / 両方)が向きを表します。ノードをクリックすると、繋がっている関係性が浮かび上がって一目で把握できます。</p>
+
+    <p class="credit">この考え方は、西野亮廣氏のnote「『シナジーマップ』を描いて、競合と差をつけろ」で紹介されている手法を参考にしています。</p>
+  </div>
+</div>
+</body>
+</html>
